@@ -1,0 +1,91 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Datalis",
+      "domain": "datalis.app",
+      "visits": 0,
+      "mom": 0,
+      "search": 0,
+      "direct": 0,
+      "source": "https://vaneform.com/e/datalis-app",
+      "period": "2026-10",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Honeygain",
+      "domain": "honeygain.com",
+      "visits": 4420000,
+      "mom": 0.79,
+      "search": 11.5,
+      "direct": 67.9,
+      "source": "https://vaneform.com/e/honeygain-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Background earning app paying users for sharing unused internet bandwidth - the largest consumer passive-data rival and the volume benchmark for this channel."
+    },
+    {
+      "name": "MobileXpression",
+      "domain": "mobilexpression.com",
+      "visits": 1420000,
+      "mom": -13.26,
+      "search": 7.4,
+      "direct": 82.3,
+      "source": "https://vaneform.com/e/mobilexpression-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Comscore research panel app that rewards consumers for sharing anonymous web and app activity - the largest pure consumer data-reward panel here."
+    },
+    {
+      "name": "EarnApp",
+      "domain": "earnapp.com",
+      "visits": 1040000,
+      "mom": -12.94,
+      "search": 7.9,
+      "direct": 77,
+      "source": "https://vaneform.com/e/earnapp-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Bright Data background app that pays users for spare bandwidth - Honeygain's closest peer in consumer passive-data rewards."
+    },
+    {
+      "name": "Mindrift",
+      "domain": "mindrift.ai",
+      "visits": 590170,
+      "mom": -28.49,
+      "search": 47.5,
+      "direct": 37.9,
+      "source": "https://vaneform.com/e/mindrift-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Toloka consumer platform paying people to record and evaluate data for AI training - the AI-evaluation side of the same contributor supply."
+    },
+    {
+      "name": "Gener8",
+      "domain": "gener8ads.com",
+      "visits": 396120,
+      "mom": -21.87,
+      "search": 28,
+      "direct": 46.7,
+      "source": "https://vaneform.com/e/gener8ads-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "UK data-reward app and browser: members earn points for sharing browsing, email and purchase data, sold as a consented panel; 500K+ users."
+    },
+    {
+      "name": "Measure Protocol",
+      "domain": "measureprotocol.com",
+      "visits": 369020,
+      "mom": -15.37,
+      "search": 7.9,
+      "direct": 52.7,
+      "source": "https://vaneform.com/e/measureprotocol-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Behavioural data platform rewarding consumers for sharing app, search and social journeys - the closest same-model direct rival."
+    }
+  ]
+}

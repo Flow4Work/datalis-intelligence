@@ -1,0 +1,642 @@
+{
+  "checkedAt": "2026-12-27",
+  "contentPages": [
+    [
+      "Home - 'Get paid for your data without giving up your privacy' (consumer waitlist, rewards, FAQ)",
+      "홈 - '프라이버시를 지키고 데이터로 보상받기' (소비자 웨이트리스트·보상·FAQ)",
+      "https://datalis.app/"
+    ],
+    [
+      "For AI Labs - 'Ethical ground-truth data for AI fairness and evaluation'",
+      "AI 랩용 - 'AI 공정성·평가를 위한 윤리적 정답 데이터'",
+      "https://datalis.app/ai-labs"
+    ],
+    [
+      "Pilot Access - free 30-day pilot request form",
+      "파일럿 액세스 - 무료 30일 파일럿 신청 폼",
+      "https://datalis.app/pilot-access"
+    ],
+    [
+      "Model - market & model validation infographic (footer link 'Model')",
+      "모델 - 시장·모델 검증 인포그래픽 (푸터 'Model' 링크)",
+      "https://datalis.app/invest"
+    ],
+    [
+      "Careers - 'Join the founding team' (2 open roles, mailto apply)",
+      "커리어 - '창업팀 합류' (공고 2건, 이메일 지원)",
+      "https://datalis.app/careers"
+    ],
+    [
+      "Job posting - Founding Head of Growth → Chief Marketing Officer",
+      "채용공고 - Founding Head of Growth → Chief Marketing Officer",
+      "https://datalis.app/careers#7v9nvvq3ru3rjke60uh6jynax"
+    ],
+    [
+      "Privacy Policy (effective 25 Sep 2025)",
+      "개인정보 처리방침 (2025-09-25 시행)",
+      "https://datalis.app/privacy"
+    ],
+    [
+      "Terms of Service (effective 1 Sep 2025)",
+      "이용약관 (2025-09-01 시행)",
+      "https://datalis.app/terms"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Hey",
+      "price": "From $5 per data sale; surveys from $3; voice interviews from $5",
+      "free": [
+        "US/Canada 'data wallet' that pays consumers for the records they choose to share (Facebook posts, Amazon purchases, YouTube history, tax records) plus paid surveys and voice interviews; the closest consumer-facing 'get paid for your data' rival.",
+        "미국·캐나다 소비자가 페이스북 글, 아마존 구매, 유튜브 시청, 세금 기록 등을 선택해 공유하면 돈을 주는 '데이터 월렛' 서비스. 유료 설문·음성 인터뷰도 결합해 '데이터로 돈 번다' 소비자 시장에서 가장 가까운 경쟁자."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://hey.ai/?for=sell",
+      "note": [
+        "US/Canada 'data wallet' that pays consumers for the records they choose to share (Facebook posts, Amazon purchases, YouTube history, tax records) plus paid surveys and voice interviews; the closest consumer-facing 'get paid for your data' rival.",
+        "미국·캐나다 소비자가 페이스북 글, 아마존 구매, 유튜브 시청, 세금 기록 등을 선택해 공유하면 돈을 주는 '데이터 월렛' 서비스. 유료 설문·음성 인터뷰도 결합해 '데이터로 돈 번다' 소비자 시장에서 가장 가까운 경쟁자."
+      ]
+    },
+    {
+      "name": "Measure Protocol",
+      "price": "$99/month and $299/month (Predict plans)",
+      "free": [
+        "Behavioural data platform that rewards consumers for sharing app, search, social and commerce journeys, sold to researchers and brands as real-time consumer insight; now sells 'Predict' plans.",
+        "소비자가 앱·검색·소셜·커머스 이용 흐름을 공유하면 보상하고, 이를 리서처·브랜드에 실시간 소비자 인사이트로 파는 행동 데이터 플랫폼. 현재 'Predict' 요금제 판매 중."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.measureprotocol.com/pricing",
+      "note": [
+        "Behavioural data platform that rewards consumers for sharing app, search, social and commerce journeys, sold to researchers and brands as real-time consumer insight; now sells 'Predict' plans.",
+        "소비자가 앱·검색·소셜·커머스 이용 흐름을 공유하면 보상하고, 이를 리서처·브랜드에 실시간 소비자 인사이트로 파는 행동 데이터 플랫폼. 현재 'Predict' 요금제 판매 중."
+      ]
+    },
+    {
+      "name": "CitizenMe",
+      "price": "—",
+      "free": [
+        "UK 'data dividend' app: consumers share data and answer questions for payment while brands buy aggregated, ethical insights - same consent-for-reward consumer proposition.",
+        "영국의 '데이터 배당' 앱. 소비자가 데이터를 공유하고 질문에 답하면 대가를 받고 브랜드는 집계된 윤리적 인사이트를 구매하는, 동의-보상 구조가 같은 소비자 서비스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://citizenme.com/",
+      "note": [
+        "UK 'data dividend' app: consumers share data and answer questions for payment while brands buy aggregated, ethical insights - same consent-for-reward consumer proposition.",
+        "영국의 '데이터 배당' 앱. 소비자가 데이터를 공유하고 질문에 답하면 대가를 받고 브랜드는 집계된 윤리적 인사이트를 구매하는, 동의-보상 구조가 같은 소비자 서비스."
+      ]
+    },
+    {
+      "name": "Honeygain",
+      "price": "—",
+      "free": [
+        "Background earning app paying users for unused internet traffic - the largest consumer 'passive income from your data/device' rival and the volume benchmark for this acquisition channel.",
+        "남는 인터넷 트래픽을 공유하면 돈을 주는 백그라운드 수익 앱. '내 기기·데이터로 용돈 버는' 소비자 시장에서 규모가 가장 큰 경쟁자이자 이 획득 채널의 벤치마크."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.honeygain.com/",
+      "note": [
+        "Background earning app paying users for unused internet traffic - the largest consumer 'passive income from your data/device' rival and the volume benchmark for this acquisition channel.",
+        "남는 인터넷 트래픽을 공유하면 돈을 주는 백그라운드 수익 앱. '내 기기·데이터로 용돈 버는' 소비자 시장에서 규모가 가장 큰 경쟁자이자 이 획득 채널의 벤치마크."
+      ]
+    },
+    {
+      "name": "Killi (now redirects to Reklaim)",
+      "price": "—",
+      "free": [
+        "Canadian consumer data-compensation app (Killi) that paid people for verified identity and behaviour data; Vaneform now resolves killi.io to a Reklaim-branded page ('Join Reklaim - Take Back What's Yours!').",
+        "검증된 신원·행동 데이터 제공 대가로 소비자에게 보상하던 캐나다 앱 킬리. 현재 Vaneform 기준 killi.io는 'Reklaim' 브랜드 페이지로 연결됨."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://vaneform.com/e/killi-io",
+      "note": [
+        "Canadian consumer data-compensation app (Killi) that paid people for verified identity and behaviour data; Vaneform now resolves killi.io to a Reklaim-branded page ('Join Reklaim - Take Back What's Yours!').",
+        "검증된 신원·행동 데이터 제공 대가로 소비자에게 보상하던 캐나다 앱 킬리. 현재 Vaneform 기준 killi.io는 'Reklaim' 브랜드 페이지로 연결됨."
+      ]
+    },
+    {
+      "name": "Datavar",
+      "price": "—",
+      "free": [
+        "Early-stage 'consented data layer for AI': people get paid each time the data they already produce is licensed, and AI teams license consented, auditable datasets from real people - nearly identical two-sided pitch.",
+        "초기 단계의 'AI용 동의 데이터 레이어'. 이미 생산하는 데이터가 라이선스될 때마다 개인이 돈을 받고, AI 팀은 실제 사람의 동의·감사 가능 데이터셋을 라이선스하는 사실상 같은 투사이드 모델."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://datavar.xyz/",
+      "note": [
+        "Early-stage 'consented data layer for AI': people get paid each time the data they already produce is licensed, and AI teams license consented, auditable datasets from real people - nearly identical two-sided pitch.",
+        "초기 단계의 'AI용 동의 데이터 레이어'. 이미 생산하는 데이터가 라이선스될 때마다 개인이 돈을 받고, AI 팀은 실제 사람의 동의·감사 가능 데이터셋을 라이선스하는 사실상 같은 투사이드 모델."
+      ]
+    },
+    {
+      "name": "CollectData",
+      "price": "—",
+      "free": [
+        "Consented multimodal ground-truth data for AI (video, LiDAR, audio, guided interviews) collected from a vetted contributor network that is paid per task via Stripe - competes for the same privacy-conscious contributors and AI-lab budgets.",
+        "동의 기반 멀티모달 정답 데이터(영상·라이다·오디오·가이드 인터뷰)를 검증된 기여자 네트워크에서 모아 AI 팀에 파는 서비스. 같은 기여자와 AI 랩 예산을 두고 경쟁."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://collectdata.io/",
+      "note": [
+        "Consented multimodal ground-truth data for AI (video, LiDAR, audio, guided interviews) collected from a vetted contributor network that is paid per task via Stripe - competes for the same privacy-conscious contributors and AI-lab budgets.",
+        "동의 기반 멀티모달 정답 데이터(영상·라이다·오디오·가이드 인터뷰)를 검증된 기여자 네트워크에서 모아 AI 팀에 파는 서비스. 같은 기여자와 AI 랩 예산을 두고 경쟁."
+      ]
+    },
+    {
+      "name": "DataDrop by Dataplus+",
+      "price": "—",
+      "free": [
+        "Near-copy of Datalis' consumer pitch: '5 photos. 5 minutes. Help fix AI bias.' 2,400+ contributors across 48 countries, photos used for AI training, compensation programme 'launching soon'.",
+        "Datalis의 소비자 피치와 거의 같은 서비스. '사진 5장, 5분이면 AI 편향을 고친다'며 48개국 2,400+ 기여자를 모집 중이고 보상 프로그램은 '곧 시작'이라고 안내."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://datadrop.dataplus.ai/",
+      "note": [
+        "Near-copy of Datalis' consumer pitch: '5 photos. 5 minutes. Help fix AI bias.' 2,400+ contributors across 48 countries, photos used for AI training, compensation programme 'launching soon'.",
+        "Datalis의 소비자 피치와 거의 같은 서비스. '사진 5장, 5분이면 AI 편향을 고친다'며 48개국 2,400+ 기여자를 모집 중이고 보상 프로그램은 '곧 시작'이라고 안내."
+      ]
+    },
+    {
+      "name": "Veraset",
+      "price": "—",
+      "free": [
+        "Privacy-first location-data supplier selling consented movement data to 100+ commercial, research and public-sector clients - the incumbent alternative for buyers who want mobility/geospatial ground truth.",
+        "동의 기반 이동 데이터를 100개 이상 상업·연구·공공 고객에게 파는 위치 데이터 공급자. 이동·지오스페이셜 정답 데이터를 원하는 구매자의 기존 대안."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.veraset.com/",
+      "note": [
+        "Privacy-first location-data supplier selling consented movement data to 100+ commercial, research and public-sector clients - the incumbent alternative for buyers who want mobility/geospatial ground truth.",
+        "동의 기반 이동 데이터를 100개 이상 상업·연구·공공 고객에게 파는 위치 데이터 공급자. 이동·지오스페이셜 정답 데이터를 원하는 구매자의 기존 대안."
+      ]
+    },
+    {
+      "name": "Diversity Photos",
+      "price": "—",
+      "free": [
+        "Sells ethically sourced, creator-consented diverse evaluation datasets (50K+ images, 1M+ audio/voice samples) explicitly to measure fairness and find blind spots in AI models - an adjacent supplier of fairness-evaluation data.",
+        "제작자 동의를 받은 다양한 평가용 데이터셋(이미지 5만 장+, 오디오·음성 100만 샘플+)을 AI 모델의 공정성 측정·사각지대 탐지용으로 파는 인접 공급자."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.diversityphotos.com/datasets",
+      "note": [
+        "Sells ethically sourced, creator-consented diverse evaluation datasets (50K+ images, 1M+ audio/voice samples) explicitly to measure fairness and find blind spots in AI models - an adjacent supplier of fairness-evaluation data.",
+        "제작자 동의를 받은 다양한 평가용 데이터셋(이미지 5만 장+, 오디오·음성 100만 샘플+)을 AI 모델의 공정성 측정·사각지대 탐지용으로 파는 인접 공급자."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Show HN: Ethical demographic and location datasets for AI fairness (free pilot)",
+        "Show HN: Ethical demographic and location datasets for AI fairness (free pilot)"
+      ],
+      "url": "https://datalis.app/pilot-access",
+      "note": [
+        "Datalis founder launched the pilot on HN, offering free access to consent-verified demographic and location datasets for AI fairness evaluation.",
+        "Datalis 창업자가 HN에 올린 파일럿 출시 글. AI 공정성 평가용 동의 기반 인구·위치 데이터셋 무료 파일럿을 제공한다고 소개한다."
+      ]
+    },
+    {
+      "title": [
+        "Aussie-founded app that pays users for sharing data (ethically). Waitlist open",
+        "Aussie-founded app that pays users for sharing data (ethically). Waitlist open"
+      ],
+      "url": "https://www.reddit.com/r/AustralianStartups/comments/1o6yaqq/aussiefounded_app_that_pays_users_for_sharing/",
+      "note": [
+        "Founder post announcing the Datalis beta waitlist, aggregated consent-verified data and early Antler backing.",
+        "Datalis 베타 웨이트리스트와 Antler의 초기 후원을 알리는 창업자 게시글."
+      ]
+    },
+    {
+      "title": [
+        "Pilot access to anonymised demographic + location datasets for AI fairness and model evaluation",
+        "Pilot access to anonymised demographic + location datasets for AI fairness and model evaluation"
+      ],
+      "url": "https://www.reddit.com/r/LLM/comments/1o7y9ix/pilot_access_to_anonymised_demographic_location/",
+      "note": [
+        "Datalis asked AI researchers for pilot feedback on its anonymised demographic and location datasets.",
+        "AI 연구자들에게 익명 인구·위치 데이터셋 파일럿 피드백을 요청한 글."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn (company)",
+      "url": "https://www.linkedin.com/company/datalisapp",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X / Twitter (@DatalisApp)",
+      "url": "https://x.com/DatalisApp",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Crunchbase (Datalis Pty Ltd)",
+      "url": "https://www.crunchbase.com/organization/datalis-pty-ltd",
+      "kind": [
+        "Company database profile",
+        "기업 DB 프로필"
+      ]
+    },
+    {
+      "name": "Antler Job Board (investor portfolio listing)",
+      "url": "https://careers.antler.co/companies/datalis",
+      "kind": [
+        "Investor portfolio profile",
+        "투자사 포트폴리오 프로필"
+      ]
+    },
+    {
+      "name": "LinkedIn (founder Davis Grainger)",
+      "url": "https://www.linkedin.com/in/davisgrainger",
+      "kind": [
+        "Founder profile",
+        "창업자 프로필"
+      ]
+    },
+    {
+      "name": "davisgrainger.com (founder site)",
+      "url": "https://davisgrainger.com/",
+      "kind": [
+        "Founder site",
+        "창업자 개인 사이트"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Show payout timing next to the reward claim",
+        "보상 문구 옆에 지급 시점 표시"
+      ],
+      "body": [
+        "The hero promises getting paid for data and the meta description says earn up to $50/month, while the FAQ says early testers earn $10 to $50 per month equivalent and payouts only start at public launch. That gap invites the is this crypto question the FAQ has to answer.",
+        "히어로는 데이터로 돈을 번다고 말하고 메타 설명은 월 최대 50달러라고 하지만, FAQ는 초기 테스터가 월 10~50달러 상당을 받고 지급은 정식 출시부터라고 적혀 있다. 이 간극이 FAQ의 가상화폐냐는 질문을 부른다."
+      ],
+      "hypothesis": [
+        "Stating the tester range and payout timing in the hero will raise waitlist conversion without lowering signup quality.",
+        "히어로에 테스터 범위와 지급 시점을 밝히면 가입 품질을 떨어뜨리지 않고 대기자 전환율이 오른다."
+      ],
+      "test": [
+        "A/B the hero subhead and first FAQ item over 21 days or 2,000 landing sessions per arm, 50/50 split on landing_view.",
+        "히어로 부제와 첫 FAQ 항목을 21일 또는 랜딩 세션 기준 군당 2,000건까지 50대 50으로 나눠 A/B 비교한다."
+      ],
+      "kpi": [
+        "Waitlist signup rate per landing session.",
+        "랜딩 세션당 대기자 가입 전환율."
+      ],
+      "guardrail": [
+        "Email complaint rate and week one data share rate stay flat or better.",
+        "이메일 민원율과 1주차 데이터 공유율이 유지되거나 개선돼야 한다."
+      ],
+      "evidence": {
+        "audit": [
+          "hero",
+          "faq",
+          "trust"
+        ],
+        "reviewTopics": [
+          "payouts",
+          "privacy"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": [
+          "get paid for your data",
+          "datalis"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Move the privacy proof above the fold",
+        "개인정보 보호 근거를 첫 화면으로"
+      ],
+      "body": [
+        "The strongest differentiator is that Datalis only exports aggregated, anonymised panels with k-anonymity and never raw trails, but that proof sits below the hero badges and inside the privacy policy. Privacy-sensitive visitors decide before they scroll.",
+        "데이터리스의 가장 큰 차별점은 원본 경로 없이 k-익명성을 지킨 집계·익명 패널만 내보낸다는 점인데, 그 근거가 히어로 배지 아래와 개인정보 처리방침 안에만 있다. 프라이버시에 민감한 방문자는 스크롤하기 전에 결정한다."
+      ],
+      "hypothesis": [
+        "Bringing the no raw data and k-anonymity explanation directly under the hero will lift waitlist signups from privacy-minded traffic.",
+        "원본 데이터 없음과 k-익명성 설명을 히어로 바로 아래로 옮기면 프라이버시에 민감한 유입의 대기자 가입이 늘어난다."
+      ],
+      "test": [
+        "A/B a compact privacy proof block with the k-anonymity line against the current layout for 21 days, judged on signup rate by traffic source.",
+        "k-익명성 문장이 들어간 간결한 개인정보 보호 블록을 현재 레이아웃과 21일간 A/B 비교하고 유입 경로별 가입 전환율로 판정한다."
+      ],
+      "kpi": [
+        "Waitlist signup rate from organic, referral and community traffic.",
+        "자연 검색, 추천, 커뮤니티 유입의 대기자 가입 전환율."
+      ],
+      "guardrail": [
+        "No wording change to what the privacy policy actually promises.",
+        "개인정보 처리방침이 실제로 약속한 내용의 문구는 바꾸지 않는다."
+      ],
+      "evidence": {
+        "audit": [
+          "trust",
+          "hero"
+        ],
+        "reviewTopics": [
+          "privacy",
+          "consent"
+        ],
+        "pages": [
+          0,
+          2
+        ],
+        "keywords": [
+          "data privacy app",
+          "sell your data"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Put a creator proof video on the landing",
+        "랜딩에 크리에이터 후기 영상 배치"
+      ],
+      "body": [
+        "Early testers can earn $10 to $50 per month equivalent and rewards rise with participation, but the site relies on text to explain the vault, consent and reward flow. A short screen-recorded story from a real user answers how it works faster than copy.",
+        "초기 테스터는 월 10~50달러 상당을 벌고 참여가 늘수록 보상이 오르지만, 현재 사이트는 금고, 동의, 보상 흐름을 글로만 설명한다. 실제 사용자의 짧은 화면 기록 후기가 문구보다 빠르게 작동 방식을 보여준다."
+      ],
+      "hypothesis": [
+        "A playable vertical proof video beside the hero will increase signup rate and video-assisted conversions.",
+        "히어로 옆에 재생 가능한 세로형 후기 영상을 두면 가입 전환율과 영상 시청 후 전환이 늘어난다."
+      ],
+      "test": [
+        "Landing A/B with and without the video for 21 days or 1,500 sessions per arm; separately compare muted autoplay against click to play.",
+        "영상 유무로 21일 또는 군당 1,500세션까지 랜딩 A/B를 하고, 음소거 자동 재생과 클릭 재생도 따로 비교한다."
+      ],
+      "kpi": [
+        "Signup rate per session and signup rate among video viewers.",
+        "세션당 가입 전환율, 영상 시청자 가입 전환율."
+      ],
+      "guardrail": [
+        "Videos never quote earnings beyond the FAQ range or promise payout dates.",
+        "영상은 FAQ 범위를 넘는 수익이나 지급 시점을 약속하지 않는다."
+      ],
+      "evidence": {
+        "audit": [
+          "hero",
+          "social-proof"
+        ],
+        "reviewTopics": [
+          "rewards",
+          "trust"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": [
+          "get paid for your data app"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Add a referral step to the waitlist confirmation",
+        "대기자 확인 화면에 추천 단계 추가"
+      ],
+      "body": [
+        "The waitlist confirmation only says you are in and boosted rewards are locked, with 342 of 500 boosted slots left. New signups are at their most engaged at that moment, yet there is no way to invite friends for a higher reward tier.",
+        "대기자 등록 완료 화면은 등록됐고 부스트 보상이 잠겼다는 안내와 부스트 슬롯 500개 중 342개가 남았다는 문구뿐이다. 가입 직후가 가장 몰입도 높은 순간인데, 더 높은 보상 등급을 위해 친구를 초대할 방법이 없다."
+      ],
+      "hypothesis": [
+        "Offering a boosted tier for three invited friends on the confirmation screen will add referral signups at low cost.",
+        "확인 화면에서 친구 세 명을 초대하면 보상 등급을 올려준다고 제안하면 적은 비용으로 추천 가입이 늘어난다."
+      ],
+      "test": [
+        "50/50 test on the confirmation screen for 14 days; control sees the current message, variant sees a shareable code and tier ladder.",
+        "확인 화면에서 14일간 50대 50으로 시험한다. 대조군은 현재 문구, 실험군은 공유 코드와 등급 사다리를 본다."
+      ],
+      "kpi": [
+        "Referred signups per 100 waitlist signups.",
+        "대기자 가입 100건당 추천 유입 가입 수."
+      ],
+      "guardrail": [
+        "Duplicate or fake signups flagged per 1,000 invites stay under the agreed limit.",
+        "초대 1,000건당 중복 또는 부정 가입 신고가 합의 한도 아래여야 한다."
+      ],
+      "evidence": {
+        "audit": [
+          "waitlist",
+          "cta"
+        ],
+        "reviewTopics": [
+          "referrals",
+          "rewards"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": [
+          "get paid for your data app",
+          "get paid for sharing your data"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Make boosted reward scarcity explicit in the call to action",
+        "행동 유도 문구에 부스트 보상 한정 수량 명시"
+      ],
+      "body": [
+        "Only 342 of 500 boosted slots remain and the counter lives inside the modal, while the main button just says join with boosted rewards. Limited availability is a credible reason to act now but visitors cannot see it before clicking.",
+        "부스트 슬롯 500개 중 342개만 남았는데 이 숫자는 모달 안에만 있고, 메인 버튼은 부스트 보상으로 참여하기라고만 적혀 있다. 한정 수량은 지금 행동할 이유가 되지만 방문자는 클릭하기 전에 볼 수 없다."
+      ],
+      "hypothesis": [
+        "Showing remaining boosted slots next to the primary button will lift modal open and signup rates.",
+        "주요 버튼 옆에 남은 부스트 슬롯을 표시하면 모달 열람률과 가입 전환율이 오른다."
+      ],
+      "test": [
+        "A/B the button with the live remaining count against the plain label for 14 days or 1,500 sessions per arm.",
+        "실시간 잔여 수를 붙인 버튼과 기본 문구를 14일 또는 군당 1,500세션까지 A/B 비교한다."
+      ],
+      "kpi": [
+        "Modal open rate and waitlist signup rate per landing session.",
+        "랜딩 세션당 모달 열람률과 대기자 가입 전환율."
+      ],
+      "guardrail": [
+        "Count must be real and never reset to fake scarcity; turn the element off when slots run out.",
+        "숫자는 실제 값이어야 하고 가짜 희소성을 만들려고 초기화하지 않으며, 슬롯이 소진되면 표시를 내린다."
+      ],
+      "evidence": {
+        "audit": [
+          "cta",
+          "waitlist"
+        ],
+        "reviewTopics": [
+          "rewards",
+          "scarcity"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": [
+          "earn money sharing data"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "datalis|datalishq|davis grainger"
+    },
+    {
+      "id": "earn",
+      "name": [
+        "Get paid for data",
+        "데이터 판매 보상"
+      ],
+      "color": "#b45309",
+      "match": "get paid for (your )?(personal |phone )?data|sell (your )?data|paid to share data|data dividend|reward app|earn money sharing data"
+    },
+    {
+      "id": "privacy",
+      "name": [
+        "Privacy and consent",
+        "프라이버시와 동의"
+      ],
+      "color": "#0369a1",
+      "match": "data privacy app|private data sharing|anonymous data|k-anonymity|consent|opt out|no raw data"
+    },
+    {
+      "id": "ai-fairness",
+      "name": [
+        "AI fairness",
+        "AI 공정성"
+      ],
+      "color": "#7c3aed",
+      "match": "ai bias|fairness|model risk|bias audit|ai evaluation|dataset for ai|training data"
+    },
+    {
+      "id": "location",
+      "name": [
+        "Location data",
+        "위치 데이터"
+      ],
+      "color": "#475569",
+      "match": "location data|share location|gps data|geolocation|postcode|zip code data"
+    },
+    {
+      "id": "alternatives",
+      "name": [
+        "Alternatives",
+        "대체 서비스"
+      ],
+      "color": "#be123c",
+      "match": "alternative|competitor|vs |like kled|like perks|similar app"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#64748b",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "earn",
+    "privacy",
+    "ai-fairness",
+    "location",
+    "alternatives",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

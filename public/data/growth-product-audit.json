@@ -1,0 +1,145 @@
+{
+  "checkedAt": "2026-12-27",
+  "source": "https://datalis.app",
+  "sourceRead": "2026-12-27T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 2847,
+  "perkOpens": 2400,
+  "registeredUsers": 2847,
+  "livePerks": 850,
+  "monthlyVisitors": 0,
+  "monthlyOpens": 0,
+  "catalogueCount": 6,
+  "top": [
+    [
+      "datalis",
+      110
+    ]
+  ],
+  "issues": [
+    {
+      "id": "boosted-slots-contradiction",
+      "severity": "high",
+      "url": "https://datalis.app/",
+      "title": "Sign-up counter contradicts the 'first 500 sign-ups' scarcity offer",
+      "titleKo": "가입자 수 표시와 '선착순 500명' 한정 혜택이 서로 모순됨",
+      "reproduce": "Open https://datalis.app/ and read the hero badge 'Users signed up: 2,847', then click 'Join - Boosted Rewards'. The modal header reads '500 boosted slots available. 342 remaining.' while the rewards section above it says 'The first 500 sign-ups lock in boosted payouts.'",
+      "reproduceKo": "https://datalis.app/ 에서 히어로 배지 'Users signed up: 2,847'을 확인한 뒤 'Join - Boosted Rewards' 버튼을 누르면, 모달 상단에 '500 boosted slots available. 342 remaining.'이 뜹니다. 바로 위 보상 섹션에는 'The first 500 sign-ups lock in boosted payouts.'라고 적혀 있습니다.",
+      "observed": "2,847 people have supposedly signed up, yet 342 of the first 500 boosted slots are still shown as unclaimed - and the number is hard-coded in the modal, not tied to any visible counter.",
+      "observedKo": "이미 2,847명이 가입했다고 표시되지만, 선착순 500명 한정 혜택은 아직 342자리가 남아 있다고 나옵니다. 남은 자리 숫자는 모달에 고정된 값으로 보이며 어떤 카운터와도 연결돼 있지 않습니다.",
+      "impact": "The only social-proof number on the page and the main urgency mechanic cancel each other out; first-time visitors read both in the same screen and lose trust in the reward promise - the exact conversion step a Head of Growth owns.",
+      "impactKo": "페이지의 유일한 사회적 증거 숫자와 핵심 긴급성 장치가 서로를 부정합니다. 첫 방문자가 같은 화면에서 두 문구를 함께 보게 되어 보상 약속에 대한 신뢰를 잃는 지점으로, 그로스 책임자가 직접 책임지는 전환 단계입니다.",
+      "recommendation": "Drive both numbers from one live counter (e.g. slots remaining = 500 - min(signups, 500)) or drop the 'first 500' scarcity claim until sign-ups actually approach 500.",
+      "recommendationKo": "두 숫자를 하나의 실시간 카운터에서 계산하거나(남은 자리 = 500 - min(가입자, 500)), 가입자가 실제로 500에 가까워지기 전까지는 '선착순 500명' 문구를 빼는 것이 좋습니다.",
+      "screenshot": null
+    },
+    {
+      "id": "waitlist-no-payout-date",
+      "severity": "high",
+      "url": "https://datalis.app/",
+      "title": "The 'get paid' product is still a waitlist with no payout date",
+      "titleKo": "'돈을 준다'는 제품이 아직 웨이트리스트이고 지급 시점도 없음",
+      "reproduce": "On https://datalis.app/ the primary CTA opens a 'Join the Waitlist' modal asking only for first name, email, country and optional postcode. The rewards tile says 'Start earning today ... Convert to cash at launch', and the FAQ 'When do payouts start?' answers 'At public launch.'",
+      "reproduceKo": "https://datalis.app/ 의 메인 CTA는 이름·이메일·국가·(선택)우편번호만 묻는 'Join the Waitlist' 모달을 엽니다. 보상 영역에는 'Start earning today … Convert to cash at launch'라고 적혀 있고, FAQ의 'When do payouts start?' 답변은 'At public launch.'입니다.",
+      "observed": "No app-store link, no payout date, no activation metric - the only conversion event available is submitting an email to a waitlist; the site even says the app is 'coming' via a beta contact consent checkbox.",
+      "observedKo": "앱스토어 링크도, 지급 시작일도, 활성화 지표도 없습니다. 가능한 전환 이벤트는 이메일을 웨이트리스트에 남기는 것뿐이고, 동의 체크박스 문구도 '베타 관련 연락'을 전제로 합니다.",
+      "impact": "A 100k-user goal cannot be measured or reached on a waitlist; without a launch date the growth hire inherits a funnel with no activation, retention or payout loop to optimise.",
+      "impactKo": "10만 사용자 목표는 웨이트리스트만으로는 측정할 수도, 달성할 수도 없습니다. 런칭 일정이 없으면 그로스 담당자는 활성화·리텐션·지급 루프가 없는 퍼널을 물려받게 됩니다.",
+      "recommendation": "Publish a dated launch/payout timeline on the homepage and the waitlist confirmation, and add at least one pre-launch activation step (profile completion, referral, in-app survey) so sign-ups can be scored before payouts switch on.",
+      "recommendationKo": "홈페이지와 웨이트리스트 완료 화면에 런칭·지급 일정을 날짜와 함께 공개하고, 프로필 완성·추천·설문 같은 런칭 전 활성화 단계를 하나 이상 넣어 지급 시작 전에도 가입자를 평가할 수 있게 해야 합니다.",
+      "screenshot": null
+    },
+    {
+      "id": "unnamed-social-proof-enterprise",
+      "severity": "medium",
+      "url": "https://datalis.app/ai-labs",
+      "title": "'Trusted by' for AI labs is two of its own badges and an anonymous quote",
+      "titleKo": "AI 랩용 'Trusted by'가 자사 배지 2개와 익명 인용문뿐",
+      "reproduce": "Open https://datalis.app/ai-labs and scroll to 'Trusted by'. It shows the Antler and NVIDIA Inception images plus one testimonial attributed to '— AI Safety Team, Anonymised Pilot Partner'. There is no named customer, logo wall, case study or published price for the paid subscription (the pilot page only says 'Cost: Free' and 'Optional LOI or subscription discussion').",
+      "reproduceKo": "https://datalis.app/ai-labs 의 'Trusted by' 섹션에는 Antler·NVIDIA Inception 배지와 '— AI Safety Team, Anonymised Pilot Partner'라는 익명 인용문 하나가 전부입니다. 고객사 명단, 로고, 사례 연구도 없고, 유료 구독 가격도 공개돼 있지 않습니다(파일럿 페이지에는 'Cost: Free', 'Optional LOI or subscription discussion'만 있음).",
+      "observed": "Enterprise buyers (banks, AI labs) are asked to request access without seeing a single named reference or an indicative price; the only proof points are investor/programme badges that say nothing about dataset quality.",
+      "observedKo": "은행·AI 랩 같은 기업 구매자는 이름이 밝혀진 레퍼런스도, 가격대도 없이 액세스를 요청해야 합니다. 유일한 신뢰 요소는 데이터 품질과 무관한 투자사·프로그램 배지입니다.",
+      "impact": "Weakens the enterprise side of the loop that the consumer growth engine depends on, and leaves sales with no price anchor for the 'optional LOI or subscription discussion'.",
+      "impactKo": "소비자 성장 엔진이 기대는 기업 측 수요를 약화시키고, '선택적 LOI·구독 논의' 단계에서 영업이 제시할 가격 기준점도 없게 만듭니다.",
+      "recommendation": "Name at least one design partner (or state explicitly that pilots are under NDA and show a redacted outcome), and publish indicative subscription bands per region/slice on /ai-labs.",
+      "recommendationKo": "디자인 파트너 한 곳 이상을 실명으로 공개하거나(불가하면 NDA 하 진행 중임을 명시하고 결과를 가린 형태로 제시), /ai-labs에 지역·슬라이스별 구독 가격대를 공개하는 것이 좋습니다.",
+      "screenshot": null
+    },
+    {
+      "id": "consumer-title-on-enterprise-pages",
+      "severity": "medium",
+      "url": "https://datalis.app/ai-labs",
+      "title": "Enterprise pages inherit the consumer title and the consumer 'Join the Waitlist' header",
+      "titleKo": "기업용 페이지가 소비자용 제목과 'Join the Waitlist' 헤더를 그대로 물려받음",
+      "reproduce": "Open https://datalis.app/ai-labs or https://datalis.app/pilot-access in a browser. The tab/document title is 'Datalis - Get paid for your data, safely' (the consumer title), the header still shows the consumer nav (How it works, Privacy, FAQ) and the 'Join the Waitlist' button, while the body is an enterprise datasheet. Only /careers sets its own title ('Careers at Datalis | Join the Founding Team').",
+      "reproduceKo": "브라우저에서 https://datalis.app/ai-labs 또는 /pilot-access 를 엽니다. 탭 제목은 소비자용인 'Datalis - Get paid for your data, safely' 그대로이고, 헤더에는 소비자용 내비게이션(How it works, Privacy, FAQ)과 'Join the Waitlist' 버튼이 남아 있습니다. 페이지 본문만 기업용 데이터시트입니다. 자체 제목을 쓰는 페이지는 /careers 뿐입니다.",
+      "observed": "A bank or AI-lab evaluator landing on /ai-labs sees a consumer app title in the tab, in bookmarks and in shared links, and the most prominent header button invites them to join a consumer waitlist instead of requesting pilot access.",
+      "observedKo": "은행·AI 랩 담당자가 /ai-labs에 들어오면 탭·북마크·공유 링크에 소비자 앱 제목이 뜨고, 가장 눈에 띄는 헤더 버튼은 파일럿 신청이 아니라 소비자 웨이트리스트 가입입니다.",
+      "impact": "Mixes two audiences with opposite messages (earn $10-$50/month vs. buy evaluation panels) in the same viewport, weakens credibility with enterprise buyers and hurts how the page appears when shared internally.",
+      "impactKo": "한 화면에 '월 $10~$50 벌기'와 '평가 패널 구매'라는 상반된 메시지가 섞여 기업 구매자 신뢰를 떨어뜨리고, 내부 공유 시 페이지가 보이는 방식도 나빠집니다.",
+      "recommendation": "Give /ai-labs and /pilot-access their own document title/description and an enterprise header (For AI Labs · Pricing/Docs · Request Pilot Access) instead of the consumer waitlist button.",
+      "recommendationKo": "/ai-labs와 /pilot-access에 별도 문서 제목·설명을 지정하고, 헤더도 소비자 웨이트리스트 버튼 대신 기업용(For AI Labs · 요금/문서 · 파일럿 신청)으로 바꿔야 합니다.",
+      "screenshot": null
+    },
+    {
+      "id": "spa-shell-zero-seo",
+      "severity": "medium",
+      "url": "https://datalis.app/sitemap.xml",
+      "title": "JavaScript-only shell: no sitemap and one shared meta description for every route",
+      "titleKo": "JS 전용 셸: 사이트맵 없음, 모든 경로가 SEO 메타 설명 하나를 공유",
+      "reproduce": "Fetch https://datalis.app/sitemap.xml (HTTP 404) and https://datalis.app/robots.txt (Allow rules only, no Sitemap line). Fetch https://datalis.app/ai-labs.html source: it returns the same 2.4 KB shell with <div id=\"root\"></div> and one bundle, title 'Datalis - Get paid for your data, safely' and meta description 'Unlike other apps that sell raw info ... Earn up to $50/month'.",
+      "reproduceKo": "https://datalis.app/sitemap.xml 는 404이고, robots.txt에는 Allow 규칙만 있고 Sitemap 줄이 없습니다. /ai-labs 등 어떤 경로를 받아도 2.4KB짜리 동일한 셸(<div id=\"root\"></div>)과 번들 하나만 오며, 제목과 메타 설명('Unlike other apps that sell raw info … Earn up to $50/month')도 전부 같습니다.",
+      "observed": "No route-specific title or description for the AI-labs, pilot, privacy or terms pages, no sitemap, and page content exists only after JavaScript runs - Vaneform models 0 monthly visits for datalis.app in 2026-08, 09 and 10 with a brand-only keyword sample ('datalis', 110 searches/month).",
+      "observedKo": "AI 랩·파일럿·개인정보·약관 페이지에는 경로별 제목·설명이 없고 사이트맵도 없습니다. 콘텐츠는 자바스크립트 실행 뒤에만 존재하며, Vaneform은 datalis.app의 2026년 8~10월 월 방문을 0으로 추정하고 검색 키워드 샘플도 브랜드명('datalis', 월 110회) 하나뿐입니다.",
+      "impact": "Organic and generative-AI discovery - a zero-budget acquisition channel for a 100k-user target - is effectively closed on an enterprise category with high-intent keywords (AI bias evaluation, consent-based datasets).",
+      "impactKo": "10만 사용자 목표에서 무예산 획득 채널인 검색·생성형 AI 노출이 사실상 막혀 있습니다. 'AI bias evaluation', 'consent-based datasets' 같은 구매 의도 높은 키워드가 걸리지 않습니다.",
+      "recommendation": "Pre-render or statically generate the enterprise and policy pages with per-route titles/descriptions and add a sitemap.xml referenced from robots.txt; only the app itself needs to stay client-side.",
+      "recommendationKo": "앱 자체를 제외한 기업·정책 페이지는 정적 생성·프리렌더링으로 경로별 제목·설명을 넣고 robots.txt에 연결되는 sitemap.xml을 추가해야 합니다.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "Users signed up",
+      "labelKo": "가입 사용자",
+      "display": "2,847",
+      "value": 2847,
+      "sourceUrl": "https://datalis.app/",
+      "quote": "Users signed up: 2,847"
+    },
+    {
+      "label": "US ZIP codes covered",
+      "labelKo": "커버리지 미국 ZIP",
+      "display": "2,400+",
+      "value": 2400,
+      "sourceUrl": "https://datalis.app/ai-labs",
+      "quote": "2,400+ US ZIPs covered"
+    },
+    {
+      "label": "AU postcodes covered",
+      "labelKo": "커버리지 호주 우편번호",
+      "display": "850+",
+      "value": 850,
+      "sourceUrl": "https://datalis.app/ai-labs",
+      "quote": "850+ AU postcodes covered"
+    },
+    {
+      "label": "Median panel size per slice",
+      "labelKo": "슬라이스당 중앙 패널 규모",
+      "display": "120",
+      "value": 120,
+      "sourceUrl": "https://datalis.app/ai-labs",
+      "quote": "120 Median panel size per slice"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "Users signed up",
+    "registeredUsersKo": "가입 사용자",
+    "perkOpensEn": "US ZIP codes covered",
+    "perkOpensKo": "커버리지 미국 ZIP",
+    "livePerksEn": "AU postcodes covered",
+    "livePerksKo": "커버리지 호주 우편번호",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

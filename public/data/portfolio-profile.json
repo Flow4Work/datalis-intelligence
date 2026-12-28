@@ -1,0 +1,21 @@
+{
+  "brand": "Datalis",
+  "domain": "datalis.app",
+  "markets": [
+    "US",
+    "EU"
+  ],
+  "jobRole": "Founding Head of Growth → Chief Marketing Officer",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-27T10:28:31.202Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

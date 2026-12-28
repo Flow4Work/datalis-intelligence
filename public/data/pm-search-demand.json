@@ -1,0 +1,132 @@
+{
+  "checkedAt": "2026-12-28",
+  "source": "Google Keyword Planner",
+  "sourceUrl": "https://www.wordstream.com/keywords",
+  "readVia": "WordStream Free Keyword Tool (Google Ads search volume), United States, 2026-12-28",
+  "geo": "US",
+  "unit": "monthly searches",
+  "unitKo": "월평균 검색량",
+  "title": {
+    "en": "Top Consumer Data & AI Searches",
+    "ko": "소비자 데이터·AI 인기 검색어"
+  },
+  "note": "Avg. monthly U.S. Google searches for each term.",
+  "rows": [
+    {
+      "keyword": "surveys for money",
+      "keywordKo": "돈 되는 설문조사",
+      "volume": 22200,
+      "display": "22,200"
+    },
+    {
+      "keyword": "paid surveys",
+      "keywordKo": "유료 설문조사",
+      "volume": 12100,
+      "display": "12,100"
+    },
+    {
+      "keyword": "data labeling",
+      "keywordKo": "데이터 라벨링",
+      "volume": 2900,
+      "display": "2,900"
+    },
+    {
+      "keyword": "train ai model",
+      "keywordKo": "AI 모델 학습",
+      "volume": 2400,
+      "display": "2,400"
+    },
+    {
+      "keyword": "ai evaluation",
+      "keywordKo": "AI 평가",
+      "volume": 1600,
+      "display": "1,600"
+    },
+    {
+      "keyword": "data annotation companies",
+      "keywordKo": "데이터 어노테이션 기업",
+      "volume": 1600,
+      "display": "1,600"
+    },
+    {
+      "keyword": "ai fairness",
+      "keywordKo": "AI 공정성",
+      "volume": 320,
+      "display": "320"
+    }
+  ],
+  "measuredNotShown": [
+    {
+      "keyword": "ai agents",
+      "volume": 110000,
+      "reason": "Google Ads broad group lumps 'ai agency' and 'ai intelligent agent' into one number; not a clean term volume"
+    },
+    {
+      "keyword": "data annotation",
+      "volume": 201000,
+      "reason": "broad group lumps the misspelling 'data notation' and 'dataset annotation' (201,000 each)"
+    },
+    {
+      "keyword": "data annotation companies",
+      "volume": 1600,
+      "reason": "shown"
+    },
+    {
+      "keyword": "ai data annotation",
+      "volume": 1300,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "ai training data",
+      "volume": 590,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "ai model training",
+      "volume": 720,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "get paid for your data",
+      "volume": 90,
+      "reason": "tiny volume; consumer data-selling terms are near zero in the US"
+    },
+    {
+      "keyword": "sell my data",
+      "volume": 90,
+      "reason": "tiny volume"
+    },
+    {
+      "keyword": "data wallet",
+      "volume": 50,
+      "reason": "tiny volume"
+    }
+  ],
+  "excluded": [
+    {
+      "keyword": "survey from google",
+      "volume": 60500,
+      "reason": "brand-led intent, not a category term"
+    },
+    {
+      "keyword": "how to delete search history from iphone",
+      "volume": 90500,
+      "reason": "'delete my data' seed surfaced device-support queries unrelated to data rights"
+    }
+  ],
+  "seeds": [
+    "sell my data",
+    "data annotation",
+    "ai evaluation",
+    "get paid for data",
+    "ai training data",
+    "delete my data",
+    "data wallet",
+    "ai agents",
+    "data labeling",
+    "ai fairness",
+    "paid surveys"
+  ],
+  "noteData": "US monthly average searches from Google Ads data, read through the WordStream Free Keyword Tool on 2026-12-28. Category terms only; no brand names.",
+  "show": 7
+}

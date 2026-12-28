@@ -1,0 +1,86 @@
+{
+  "collectedAt": "2026-12-28",
+  "source": "Google Trends",
+  "sourceUrl": "https://trends.google.com/trends/explore?date=2026-10-27%202026-12-26&q=2027%20trends%2Cai%202027%2Csell%20my%20data%2Cai%20agents%2Cdelete%20my%20data&hl=en-US",
+  "geo": "Worldwide",
+  "title": {
+    "en": "Emerging Consumer Data & AI Demand",
+    "ko": "떠오르는 소비자 데이터·AI 수요"
+  },
+  "window": {
+    "last": [
+      "2026-11-27",
+      "2026-12-26"
+    ],
+    "prev": [
+      "2026-10-27",
+      "2026-11-25"
+    ]
+  },
+  "metric": "Google Trends search interest index (each query's 61-day peak = 100), 30-day daily average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(키워드별 기간 내 최고치=100), 30일 일 평균",
+  "tested": 257,
+  "note": "Google Trends search interest, each query indexed to its own peak inside Oct 27 - Dec 26, 2026 (=100): daily average of the last 30 days (Nov 27 - Dec 26) vs the previous 30 days (Oct 27 - Nov 25). 257 consumer-data-reward, AI-evaluation, privacy and growth-marketing queries measured on 2026-12-28. Shown: the five queries with the widest month-over-month rise that rise through the final two weeks. Excluded: one-day spikes that fade within days (model validation, model monitoring, activation rate, model evaluation all hit 100 on one day around Dec 7-8 and fell back to single digits) and low-volume terms whose previous period is mostly zeros.",
+  "fields": [
+    {
+      "id": "field-1",
+      "query": "2027 trends",
+      "en": "2027 trends",
+      "ko": "2027 트렌드",
+      "shortEn": "2027 trends",
+      "shortKo": "2027 트렌드",
+      "prev": 42.9,
+      "last": 65.8,
+      "growth": 53.3,
+      "breakout": false
+    },
+    {
+      "id": "field-2",
+      "query": "ai 2027",
+      "en": "AI 2027",
+      "ko": "AI 2027",
+      "shortEn": "AI 2027",
+      "shortKo": "AI 2027",
+      "prev": 50.1,
+      "last": 74.4,
+      "growth": 48.5,
+      "breakout": false
+    },
+    {
+      "id": "field-3",
+      "query": "sell my data",
+      "en": "Sell my data",
+      "ko": "내 데이터 팔기",
+      "shortEn": "Sell my data",
+      "shortKo": "내 데이터 팔기",
+      "prev": 48,
+      "last": 58.1,
+      "growth": 21,
+      "breakout": false
+    },
+    {
+      "id": "field-4",
+      "query": "ai agents",
+      "en": "AI agents",
+      "ko": "AI 에이전트",
+      "shortEn": "AI agents",
+      "shortKo": "AI 에이전트",
+      "prev": 57.7,
+      "last": 65.4,
+      "growth": 13.4,
+      "breakout": false
+    },
+    {
+      "id": "field-5",
+      "query": "delete my data",
+      "en": "Delete my data",
+      "ko": "내 데이터 삭제",
+      "shortEn": "Delete my data",
+      "shortKo": "내 데이터 삭제",
+      "prev": 67.3,
+      "last": 74.8,
+      "growth": 11.1,
+      "breakout": false
+    }
+  ]
+}

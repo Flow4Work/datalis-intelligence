@@ -1,0 +1,80 @@
+{
+  "collectedAt": "2026-12-27",
+  "period": "2026-10",
+  "source": "https://vaneform.com/e/datalis-app",
+  "crosscheck": "https://www.similarweb.com/website/datalis.app/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 0,
+      "mom": 0
+    }
+  ],
+  "channels": [
+    [
+      "Search",
+      "검색",
+      0
+    ],
+    [
+      "Direct",
+      "직접 방문",
+      0
+    ],
+    [
+      "Referrals",
+      "추천",
+      0
+    ],
+    [
+      "Email",
+      "이메일",
+      0
+    ],
+    [
+      "Social",
+      "소셜",
+      0
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      0
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      0
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      0
+    ]
+  ],
+  "countries": [],
+  "engagement": {
+    "durationSeconds": 0,
+    "pagesPerVisit": 0,
+    "bounceRate": 0
+  },
+  "funnelSource": "https://datalis.app/careers#7v9nvvq3ru3rjke60uh6jynax",
+  "terms": "https://datalis.app/pilot-access",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/datalis.app/overview/"
+  },
+  "targets": {
+    "visits": 50000,
+    "bounceRate": 32,
+    "referralAI": 8
+  },
+  "baselineVisits": 0
+}
